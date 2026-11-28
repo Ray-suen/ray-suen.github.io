@@ -10,10 +10,11 @@ dist/                  Deployed site (what you edit and publish)
   tokens.css           Design tokens: colors, spacing, type scale, motion
   base.css             Reset and element defaults
   site.css             Page components (loads tokens.css, then base.css)
-  assets/              WebP diagrams, résumé logos, portrait
-source/                Original PNGs, never deployed
+  assets/              WebP diagrams, résumé logos, hero and about photos
+source/                Original images, never deployed
   diagrams/            Project before/after workflow diagrams
   resume/              Employer and school logos
+  photos/              Full-size personal photos (hero background, About me)
 .openai/hosting.json   Hosting config (serves dist/)
 ```
 
@@ -34,7 +35,7 @@ Then open http://localhost:8000.
 
 ## Convert images
 
-Deployed images are WebP (quality 90) to keep the page light; the PNGs in `source/` stay as the lossless originals.
+Deployed images are WebP (quality 90) to keep the page light; the PNGs in `source/` stay as the lossless originals. Personal photos work the same way: keep the full-size original in `source/photos/` and publish a resized JPEG to `dist/assets/` (`portrait.jpg` for the hero background, `about.jpg` for the About me section).
 
 ```bash
 python3 - <<'EOF'
