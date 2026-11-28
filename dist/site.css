@@ -1,7 +1,7 @@
 /* Personal portfolio: hero with portrait, résumé, eight project case studies, contact.
  * Theme: light paper with navy and copper accents. Load order: tokens.css, base.css, then this file. */
-@import url("./tokens.css?v=2");
-@import url("./base.css?v=2");
+@import url("./tokens.css?v=3");
+@import url("./base.css?v=3");
 
 html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 a:hover { text-decoration-thickness: 2px; }
