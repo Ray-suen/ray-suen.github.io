@@ -18,11 +18,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./site.css?v=8">
+  <link rel="stylesheet" href="./site.css?v=24">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
-  <div class="topbar"><div class="container"><a href="mailto:suen147258@gmail.com">suen147258@gmail.com</a></div></div>
   <header class="site-header"><div class="masthead container">
     <a class="masthead__name" href="#top" aria-label="Ray Hung Suen, back to top">Ray Hung Suen</a>
     <nav aria-label="Main navigation"><a href="#aboutme">About</a><a href="#portfolio">Projects</a><a href="#contact">Contact</a></nav>
@@ -30,33 +29,26 @@
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title"><div class="container hero__inner">
       <div class="hero__copy">
-        <p class="hero__english">Software engineering</p>
         <h1 id="hero-title">Ray Hung Suen</h1>
         <p class="hero__role">Software Engineer at SRAM</p>
         <div class="hero__actions"><a class="button button--light" href="#aboutme">About me</a><a class="button button--outline" href="#portfolio">View projects</a></div>
       </div>
-      <figure class="hero__portrait"><img src="./assets/portrait.jpg" width="441" height="567" alt="Portrait of Ray Hung Suen"><figcaption>Software engineering for the factory floor</figcaption></figure>
+      <figure class="hero__portrait"><img src="./assets/portrait.jpg" width="441" height="567" alt="Portrait of Ray Hung Suen"></figure>
     </div></section>
 
     <section class="resume container" id="aboutme" aria-labelledby="about-title">
-      <div class="resume__main">
-        <div class="resume__block"><h2 id="about-title">About me</h2><p>I have an M.S. in Applied Mathematics from National Sun Yat-sen University and work as a software engineer at SRAM. I build data services, monitoring tools, and inspection systems for manufacturing teams.</p></div>
+        <div class="resume__block"><h2 id="about-title">About me</h2><p>I have an M.S. in Applied Mathematics from <span class="nowrap">National Sun Yat-sen University</span> and work as a software engineer at SRAM. I build data services, monitoring tools, and inspection systems for manufacturing teams.</p></div>
+        <div class="resume__block"><h2>Skills</h2><ul class="chips"><li>Python</li><li>Go</li><li>SQL</li><li>TypeScript</li><li>React</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLite</li><li>Git</li><li>Docker</li></ul></div>
         <div class="resume__block"><h2>Experience</h2>
           <div class="resume__entry"><img class="resume__badge" src="./assets/resume/sram.webp" width="600" height="300" alt=""><div><h3>Software Engineer / SRAM</h3><p>Electrical Engineering Department / 2025 to present</p><p>Build data, monitoring, and inspection systems for manufacturing teams, from requirements and development through testing, deployment, and maintenance.</p></div></div>
           <div class="resume__entry"><img class="resume__badge" src="./assets/resume/nsysu.webp" width="378" height="310" alt=""><div><h3>Teaching Assistant: Practical and Innovative Analytics in Data Science</h3><p>National Sun Yat-sen University / Fall 2024</p><p>Supported course instruction, assignments, and student discussions.</p></div></div>
           <div class="resume__entry"><img class="resume__badge" src="./assets/resume/academia-sinica.webp" width="1593" height="1593" alt=""><div><h3>Data Science Statistical Consulting Internship</h3><p>Academia Sinica / Winter 2024</p><p>Used time-series models to analyze polling data and forecast candidate support.</p></div></div>
         </div>
         <div class="resume__block"><h2>Education</h2>
-          <div class="resume__entry"><img class="resume__badge" src="./assets/resume/nsysu.webp" width="378" height="310" alt=""><div><h3>National Sun Yat-sen University</h3><p>M.S. in Applied Mathematics (Statistics Division) · 2025</p></div></div>
-          <div class="resume__entry"><img class="resume__badge" src="./assets/resume/ncue.webp" width="1136" height="1136" alt=""><div><h3>National Changhua University of Education</h3><p>B.S. in Mathematics · 2023</p></div></div>
+          <div class="resume__entry"><img class="resume__badge" src="./assets/resume/nsysu.webp" width="378" height="310" alt=""><div><h3>National Sun Yat-sen University</h3><p>M.S. in Applied Mathematics (Statistics Division) / 2025</p></div></div>
+          <div class="resume__entry"><img class="resume__badge" src="./assets/resume/ncue.webp" width="1136" height="1136" alt=""><div><h3>National Changhua University of Education</h3><p>B.S. in Mathematics / 2023</p></div></div>
         </div>
-      </div>
-      <aside class="resume__aside" aria-label="Contact and skills">
-        <div class="resume__block"><h2>Contact</h2><a class="resume__contact" href="mailto:suen147258@gmail.com">suen147258@gmail.com</a></div>
-        <div class="resume__block"><h2>Skills</h2><p>Python, Go, SQL, TypeScript, React, FastAPI, PostgreSQL, SQLite, Git, Docker</p></div>
-        <div class="resume__block"><h2>Focus</h2><p>Manufacturing data analysis, statistical process control, production workflows, and reliable engineering tools.</p></div>
         <div class="resume__block"><h2>Certifications &amp; Awards</h2><ul class="resume__list"><li>Python Certified Professional</li><li>e-Enterprise Data Analyst Certification</li><li>Cross-Border e-Commerce Application Engineer Certification</li><li>Top of Class, Fall Semester 111 (National Changhua University of Education)</li><li>One-Year Teacher Education Scholarship (National Changhua University of Education)</li></ul></div>
-      </aside>
     </section>
 
     <section class="portfolio" id="portfolio" aria-labelledby="portfolio-title"><div class="container">
@@ -74,15 +66,14 @@
     <section class="academic container" aria-labelledby="academic-title">
       <div class="section-title"><h2 id="academic-title">Academic projects</h2><p>Four additional projects from my résumé.</p></div>
       <div class="academic__grid">
-        <article><h3>Master’s Research</h3><p>Applied deep learning to sharpen cryo-electron microscopy (Cryo-EM) images.</p></article>
+        <article><h3>Master's Research</h3><p>Applied deep learning to sharpen cryo-electron microscopy (Cryo-EM) images.</p></article>
         <article><h3>Data Visualization Dashboards</h3><p>Built a Power BI dashboard for comparing telecom plans and a Tableau dashboard for stray-animal adoption data.</p></article>
         <article><h3>Music Recommendation System</h3><p>Compared cosine, Manhattan, and Euclidean distances to recommend similar songs.</p></article>
         <article><h3>Regression Analysis</h3><p>Cleaned government data and built regression models, including tree-boosted mixed-effects models, to predict changes in crude birth rates.</p></article>
       </div>
     </section>
 
-    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="container contact__inner"><div><h2 id="contact-title">Get in touch</h2><p>I’m open to conversations about software engineering, data systems, and collaboration.</p></div><a href="mailto:suen147258@gmail.com">suen147258@gmail.com</a></div></section>
+    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="container contact__inner"><div><h2 id="contact-title">Get in touch</h2><p>I'm open to conversations about software engineering, data systems, and collaboration.</p></div><a href="mailto:suen147258@gmail.com">suen147258@gmail.com</a></div></section>
   </main>
-  <footer class="footer container"><p>Ray Hung Suen</p><a href="#top">Back to top</a></footer>
 </body>
 </html>
