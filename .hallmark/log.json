@@ -1,0 +1,28 @@
+[
+ {
+  "shape": "Marquee Hero",
+  "theme": "specimen",
+  "axes": "light/high-contrast-serif/cool",
+  "hero": "Banner",
+  "nav": "masthead",
+  "footer": "colophon block",
+  "imagery": "user workflow diagrams",
+  "photos": [],
+  "entry": "project index",
+  "fingerprint": "banner-masthead-index-workflow-rows-colophon",
+  "sections": [
+   "Hero",
+   "DataPilot case",
+   "SPC",
+   "Project index",
+   "About",
+   "Contact",
+   "Footer"
+  ],
+  "signature": "three-project index",
+  "waived": [],
+  "prompt": "software engineer personal portfolio with interview project materials",
+  "date": "2026-11-02",
+  "mode": "build"
+ }
+]
