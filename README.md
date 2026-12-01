@@ -1,4 +1,4 @@
-# Ray Hung Suen — Personal Portfolio
+# Ray Suen — Personal Portfolio
 
 A static, single-page portfolio: hero, résumé, eight professional project case studies, academic projects and contact. Plain HTML and CSS with no JavaScript, no dependencies and no build step.
 
