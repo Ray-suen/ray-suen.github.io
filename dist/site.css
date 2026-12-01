@@ -41,6 +41,7 @@ a:hover { text-decoration-thickness: 2px; }
 .resume__entry h3 { font-family: var(--font-body); font-size: var(--text-md); font-weight: 700; line-height: 1.5; letter-spacing: 0; }
 .resume__entry p { margin-top: var(--space-2xs); color: var(--color-ink-2); }
 .resume__entry p:first-of-type { font-size: var(--text-sm); color: var(--color-muted); }
+.resume__role + .resume__role { margin-top: 0; }
 .chips { display: flex; flex-wrap: wrap; gap: var(--space-xs); margin: 0; padding: 0; list-style: none; }
 .chips li { padding: var(--space-2xs) var(--space-sm); border: 1px solid var(--color-rule-2); border-radius: 6px; color: var(--color-ink-2); font-size: var(--text-sm); }
 .resume__list { margin: 0; padding-left: 1.25em; }
