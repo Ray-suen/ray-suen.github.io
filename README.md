@@ -31,7 +31,6 @@ Then open http://localhost:8000.
 1. Put the before/after diagrams in `source/diagrams/` as PNG.
 2. Convert them to WebP into `dist/assets/projects/` (see below).
 3. In `dist/index.html`, copy an existing `<article class="case-study">` block inside `#portfolio`, then update the id, title, description, tech line, captions, image paths, sizes and alt text.
-4. Update the project count in the section intro if it changes.
 
 ## Convert images
 
